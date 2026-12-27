@@ -602,34 +602,34 @@
         Перед финальным запуском проверьте entry.XXXXXX в исходном коде опубликованной формы
         и при необходимости замените action на .../d/e/<FORM_ID>/formResponse.
       -->
-      <form class="rsvp-form" id="rsvpForm" action="https://docs.google.com/forms/d/e/16_DI_aoSORhMxdQPNjBIzPrwJd4p0Bn4kRC59R5kgxY/formResponse" method="POST" target="hidden_iframe">
-        <label class="field">
-          Имя и фамилия
-          <input type="text" name="entry.1000000001" required placeholder="Например, Анна Смирнова" />
-        </label>
-        <fieldset>
-          <legend>Подтвердите присутствие на торжестве</legend>
-          <div class="radio-row">
-            <label><input type="radio" name="entry.1000000002" value="Подтверждаю" required /> Подтверждаю</label>
-            <label><input type="radio" name="entry.1000000002" value="Не смогу присутствовать" /> Не смогу присутствовать</label>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>Предпочтения по напиткам</legend>
-          <div class="checks">
-            <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Шампанское" /><span>Шампанское</span></label>
-            <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Водка" /><span>Водка</span></label>
-            <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Виски" /><span>Виски</span></label>
-            <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Вино белое" /><span>Вино белое</span></label>
-            <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Вино красное" /><span>Вино красное</span></label>
-            <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Безалкогольные напитки" /><span>Безалкогольные напитки</span></label>
-          </div>
-        </fieldset>
-        <div class="center-actions">
-          <button class="btn-pill-red" type="submit">Отправить ответ</button>
-        </div>
-        <div class="rsvp-status" id="rsvpStatus" role="status"></div>
-      </form>
+<form class="rsvp-form" id="rsvpForm" action="https://docs.google.com/forms/d/e/ВАШ_FORM_ID/formResponse" method="POST" target="hidden_iframe">
+  <label class="field">
+    Имя и фамилия
+    <input type="text" name="entry.1590596800" required placeholder="Например, Анна Смирнова" />
+  </label>
+  <fieldset>
+    <legend>Подтвердите присутствие на торжестве</legend>
+    <div class="radio-row">
+      <label><input type="radio" name="entry.1657773355" value="Подтверждаю" required /> Подтверждаю</label>
+      <label><input type="radio" name="entry.1657773355" value="Не смогу присутствовать" /> Не смогу присутствовать</label>
+    </div>
+  </fieldset>
+  <fieldset>
+    <legend>Предпочтения по напиткам</legend>
+    <div class="checks">
+      <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Шампанское" /><span>Шампанское</span></label>
+      <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Водка" /><span>Водка</span></label>
+      <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Виски" /><span>Виски</span></label>
+      <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Вино белое" /><span>Вино белое</span></label>
+      <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Вино красное" /><span>Вино красное</span></label>
+      <label class="check-item"><input type="checkbox" name="entry.1000000003" value="Безалкогольные напитки" /><span>Безалкогольные напитки</span></label>
+    </div>
+  </fieldset>
+  <div class="center-actions">
+    <button class="btn-pill-red" type="submit">Отправить ответ</button>
+  </div>
+  <div class="rsvp-status" id="rsvpStatus" role="status"></div>
+</form>
       <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
     </section>
 
