@@ -464,6 +464,11 @@
     }
       img.swatch-img { object-fit: cover; border-radius: 50%; }
     .contacts a { color: inherit; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+
+    @media (max-width: 767px) {
+      .contacts .c-line { display: block; }
+      .contacts .c-sep { display: none; }
+    }
   </style>
 </head>
 <body>
@@ -663,7 +668,7 @@
 
     <footer class="contacts">
       <p>По всем вопросам вы можете обращаться к команде наших организаторов</p>
-      <p><strong>Елизавета</strong> Телефон: <a href="tel:+79035979437"><strong>+7 (903) 597-94-37</strong></a> · Telegram: <a href="https://t.me/lizaawed" target="_blank" rel="noopener noreferrer"><strong>@lizaawed</strong></a></p>
+      <p><strong class="c-line">Елизавета</strong> <span class="c-line">Телефон: <a href="tel:+79035979437"><strong>+7 (903) 597-94-37</strong></a></span> <span class="c-sep">·</span> <span class="c-line">Telegram: <a href="https://t.me/lizaawed" target="_blank" rel="noopener noreferrer"><strong>@lizaawed</strong></a></span></p>
       <div class="footer-icons" aria-hidden="true">
         <img src="./Снимок экрана 2026-12-27 в 23.14.20.png" alt="" />
         <img src="./Снимок экрана 2026-12-27 в 23.14.30.png" alt="" />
